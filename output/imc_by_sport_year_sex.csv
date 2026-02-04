@@ -1,0 +1,1029 @@
+Year,Sport,Sex,AvgIMC,Count
+1896,"Athletics",M,21.68,6
+1896,"Gymnastics",M,27.69,3
+1896,"Weightlifting",M,28.86,1
+1896,"Wrestling",M,27.69,1
+1900,"Athletics",M,22.6,17
+1900,"Rugby",M,24.44,2
+1904,"Athletics",M,23.01,23
+1904,"Boxing",M,23.2,1
+1904,"Gymnastics",M,26.08,1
+1904,"Lacrosse",M,21.9,2
+1904,"Swimming",M,22.04,5
+1904,"Water Polo",M,22.05,1
+1904,"Wrestling",M,21.09,1
+1906,"Athletics",M,22.8,18
+1906,"Cycling",M,21.39,1
+1906,"Swimming",M,22.96,3
+1906,"Tug-Of-War",M,25.01,5
+1906,"Weightlifting",M,36.39,1
+1906,"Wrestling",M,27.62,1
+1908,"Athletics",M,22.43,32
+1908,"Cycling",M,23.48,1
+1908,"Diving",M,26.3,1
+1908,"Gymnastics",M,22.91,1
+1908,"Hockey",M,23.89,1
+1908,"Swimming",M,23.25,6
+1908,"Tug-Of-War",M,28.93,1
+1908,"Water Polo",M,25.69,6
+1908,"Wrestling",M,24.61,6
+1912,"Athletics",M,22.88,51
+1912,"Gymnastics",M,23.57,1
+1912,"Water Polo",M,26.85,4
+1912,"Wrestling",M,23.78,2
+1920,"Athletics",M,22.78,38
+1920,"Boxing",M,20.5,2
+1920,"Fencing",M,21.52,4
+1920,"Figure Skating",F,21.3,1
+1920,"Figure Skating",M,24.11,1
+1920,"Football",M,23.24,4
+1920,"Ice Hockey",M,22.55,8
+1920,"Rowing",M,24.39,10
+1920,"Rugby",M,23.99,2
+1920,"Water Polo",M,26.91,2
+1920,"Weightlifting",M,27.4,3
+1920,"Wrestling",M,25.68,3
+1924,"Athletics",M,21.98,43
+1924,"Boxing",M,21.37,3
+1924,"Cycling",M,23.83,4
+1924,"Football",M,24.5,6
+1924,"Ice Hockey",M,24.8,4
+1924,"Rowing",M,23.04,1
+1924,"Speed Skating",M,24.02,3
+1924,"Swimming",F,22.95,1
+1924,"Weightlifting",M,24.28,4
+1924,"Wrestling",M,23.3,3
+1928,"Athletics",F,19.88,8
+1928,"Athletics",M,22.63,27
+1928,"Boxing",M,20.85,2
+1928,"Figure Skating",F,18.73,1
+1928,"Football",M,24.46,8
+1928,"Ice Hockey",M,25.41,2
+1928,"Rowing",M,22.92,12
+1928,"Speed Skating",M,24.02,2
+1928,"Swimming",M,29.08,1
+1928,"Weightlifting",M,26.18,1
+1928,"Wrestling",M,24.05,3
+1932,"Athletics",F,19.68,9
+1932,"Athletics",M,22.88,28
+1932,"Boxing",M,22.92,3
+1932,"Cross Country Skiing",M,21.72,1
+1932,"Cycling",M,23.74,1
+1932,"Fencing",M,25.33,2
+1932,"Figure Skating",F,18.73,1
+1932,"Gymnastics",M,21.16,1
+1932,"Ice Hockey",M,28.63,2
+1932,"Rowing",M,22.43,12
+1932,"Sailing",M,24.69,1
+1932,"Swimming",M,20.6,2
+1932,"Weightlifting",M,25.56,2
+1932,"Wrestling",M,27.55,1
+1936,"Athletics",F,21.08,8
+1936,"Athletics",M,23.06,28
+1936,"Basketball",M,22.71,14
+1936,"Boxing",M,21.11,2
+1936,"Canoeing",M,23.77,1
+1936,"Cross Country Skiing",M,22.32,6
+1936,"Fencing",M,24.94,2
+1936,"Figure Skating",F,18.73,1
+1936,"Football",M,23.89,13
+1936,"Ice Hockey",M,22.69,6
+1936,"Rowing",M,20.9,1
+1936,"Wrestling",M,27.24,4
+1948,"Alpine Skiing",F,19.95,1
+1948,"Athletics",F,21.65,9
+1948,"Athletics",M,22.32,29
+1948,"Basketball",M,24.15,14
+1948,"Canoeing",M,23.24,2
+1948,"Cycling",M,24.38,1
+1948,"Fencing",M,23.94,7
+1948,"Football",M,24.49,1
+1948,"Gymnastics",M,21.19,5
+1948,"Hockey",M,20.2,1
+1948,"Ice Hockey",M,22.12,1
+1948,"Nordic Combined",M,21.95,1
+1948,"Rowing",M,21.15,1
+1948,"Sailing",M,25.66,1
+1948,"Swimming",M,24.69,1
+1948,"Weightlifting",M,28.57,1
+1948,"Wrestling",M,21.88,2
+1952,"Alpine Skiing",F,19.71,2
+1952,"Athletics",F,22.42,11
+1952,"Athletics",M,23.01,30
+1952,"Basketball",M,23.08,14
+1952,"Boxing",M,21.75,3
+1952,"Canoeing",F,20.93,1
+1952,"Canoeing",M,24.07,7
+1952,"Cross Country Skiing",F,23.15,1
+1952,"Cross Country Skiing",M,21.84,5
+1952,"Cycling",M,23.94,1
+1952,"Diving",F,22.1,2
+1952,"Fencing",F,22.06,1
+1952,"Fencing",M,23.74,9
+1952,"Football",M,25.88,1
+1952,"Gymnastics",M,22.91,1
+1952,"Hockey",M,20.38,2
+1952,"Ice Hockey",M,23.95,3
+1952,"Rowing",M,25.17,5
+1952,"Sailing",M,25.37,2
+1952,"Swimming",M,23.81,8
+1952,"Water Polo",M,23.84,4
+1952,"Weightlifting",M,28.6,4
+1952,"Wrestling",M,27.33,3
+1956,"Athletics",F,22.49,11
+1956,"Athletics",M,23.57,28
+1956,"Basketball",M,24.28,12
+1956,"Boxing",M,24.24,5
+1956,"Canoeing",M,24.7,6
+1956,"Cross Country Skiing",F,21.35,4
+1956,"Cross Country Skiing",M,22.63,3
+1956,"Cycling",M,20.23,3
+1956,"Diving",F,22.1,2
+1956,"Diving",M,23.44,1
+1956,"Fencing",F,22.68,1
+1956,"Fencing",M,23.2,9
+1956,"Football",M,24.15,1
+1956,"Gymnastics",F,20.76,9
+1956,"Gymnastics",M,23.83,6
+1956,"Hockey",M,21.6,5
+1956,"Ice Hockey",M,25.5,13
+1956,"Modern Pentathlon",M,22.4,1
+1956,"Rowing",M,23.32,24
+1956,"Sailing",M,26.19,7
+1956,"Ski Jumping",M,19.37,1
+1956,"Speed Skating",M,25.76,2
+1956,"Swimming",F,22.49,4
+1956,"Swimming",M,23.63,7
+1956,"Water Polo",M,24.46,8
+1956,"Weightlifting",M,29.9,5
+1956,"Wrestling",M,25.23,9
+1960,"Alpine Skiing",F,21.04,2
+1960,"Athletics",F,22.16,13
+1960,"Athletics",M,22.92,30
+1960,"Basketball",M,23.09,12
+1960,"Boxing",M,22.5,10
+1960,"Canoeing",F,24.13,3
+1960,"Canoeing",M,23.62,10
+1960,"Cross Country Skiing",F,22.43,2
+1960,"Cross Country Skiing",M,22.15,6
+1960,"Cycling",M,23.01,13
+1960,"Diving",F,22.43,2
+1960,"Diving",M,21.19,2
+1960,"Fencing",F,21.8,7
+1960,"Fencing",M,23.4,17
+1960,"Football",M,24.24,16
+1960,"Gymnastics",F,20.91,11
+1960,"Gymnastics",M,23,15
+1960,"Hockey",M,22.75,13
+1960,"Ice Hockey",M,24.65,16
+1960,"Modern Pentathlon",M,21.88,4
+1960,"Nordic Combined",M,24.38,1
+1960,"Rowing",M,23.4,26
+1960,"Sailing",M,24.37,11
+1960,"Ski Jumping",M,24.44,1
+1960,"Speed Skating",F,23.14,3
+1960,"Speed Skating",M,25.07,4
+1960,"Swimming",F,20.94,20
+1960,"Swimming",M,22.64,19
+1960,"Water Polo",M,24.36,12
+1960,"Weightlifting",M,28.09,7
+1960,"Wrestling",M,25.16,14
+1964,"Alpine Skiing",F,21.9,3
+1964,"Alpine Skiing",M,23.1,2
+1964,"Athletics",F,22.8,15
+1964,"Athletics",M,23.75,30
+1964,"Basketball",M,23.94,12
+1964,"Biathlon",M,25.01,1
+1964,"Boxing",M,23.19,10
+1964,"Canoeing",F,23.81,3
+1964,"Canoeing",M,24.1,10
+1964,"Cross Country Skiing",F,23.13,4
+1964,"Cross Country Skiing",M,22.49,7
+1964,"Cycling",M,23.67,14
+1964,"Diving",F,21,2
+1964,"Diving",M,21.46,2
+1964,"Fencing",F,21.44,6
+1964,"Fencing",M,23.39,18
+1964,"Figure Skating",F,18.44,2
+1964,"Figure Skating",M,23.28,2
+1964,"Football",M,23.2,14
+1964,"Gymnastics",F,21.22,11
+1964,"Gymnastics",M,22.73,13
+1964,"Hockey",M,21.94,15
+1964,"Ice Hockey",M,25.48,15
+1964,"Judo",M,28.34,4
+1964,"Luge",F,21.08,1
+1964,"Luge",M,25.86,2
+1964,"Modern Pentathlon",M,22.98,4
+1964,"Rowing",M,23.68,26
+1964,"Sailing",M,24.75,11
+1964,"Ski Jumping",M,25.27,1
+1964,"Speed Skating",F,22.21,4
+1964,"Speed Skating",M,24.34,4
+1964,"Swimming",F,20.87,22
+1964,"Swimming",M,23.56,28
+1964,"Volleyball",F,21.87,12
+1964,"Volleyball",M,24.88,11
+1964,"Water Polo",M,24.66,12
+1964,"Weightlifting",M,29.36,7
+1964,"Wrestling",M,25.45,16
+1968,"Alpine Skiing",F,23.5,3
+1968,"Alpine Skiing",M,23.67,3
+1968,"Athletics",F,21.87,15
+1968,"Athletics",M,23.51,30
+1968,"Basketball",M,23.6,12
+1968,"Biathlon",M,22.86,5
+1968,"Boxing",M,21.81,11
+1968,"Canoeing",F,23.81,3
+1968,"Canoeing",M,24.15,10
+1968,"Cross Country Skiing",F,20.3,4
+1968,"Cross Country Skiing",M,22.85,7
+1968,"Cycling",M,23.35,15
+1968,"Diving",F,21.98,2
+1968,"Diving",M,23.53,2
+1968,"Fencing",F,22.23,6
+1968,"Fencing",M,23.3,18
+1968,"Figure Skating",F,18.4,2
+1968,"Figure Skating",M,22.64,2
+1968,"Football",M,23.03,17
+1968,"Gymnastics",F,20.58,12
+1968,"Gymnastics",M,22.43,14
+1968,"Hockey",M,24.49,13
+1968,"Ice Hockey",M,25.39,16
+1968,"Luge",F,21.26,1
+1968,"Luge",M,25.29,3
+1968,"Modern Pentathlon",M,22.14,4
+1968,"Nordic Combined",M,23.11,1
+1968,"Rowing",M,24.11,27
+1968,"Sailing",M,24.26,11
+1968,"Ski Jumping",M,25.89,2
+1968,"Speed Skating",F,21.58,4
+1968,"Speed Skating",M,23.55,4
+1968,"Swimming",F,21.21,24
+1968,"Swimming",M,22.7,36
+1968,"Volleyball",F,23.73,11
+1968,"Volleyball",M,24.42,12
+1968,"Water Polo",M,26.1,11
+1968,"Weightlifting",M,29.14,7
+1968,"Wrestling",M,25.02,16
+1972,"Alpine Skiing",F,22.7,3
+1972,"Alpine Skiing",M,21.9,3
+1972,"Athletics",F,22.22,20
+1972,"Athletics",M,23.34,30
+1972,"Basketball",M,23.78,12
+1972,"Biathlon",M,22.43,5
+1972,"Boxing",M,21.41,11
+1972,"Canoeing",F,24.46,4
+1972,"Canoeing",M,24.44,14
+1972,"Cross Country Skiing",F,22.05,5
+1972,"Cross Country Skiing",M,22.93,7
+1972,"Cycling",M,23.68,14
+1972,"Diving",F,20.24,2
+1972,"Diving",M,23.34,2
+1972,"Fencing",F,21.9,6
+1972,"Fencing",M,23.69,18
+1972,"Figure Skating",F,20.47,2
+1972,"Figure Skating",M,22.89,2
+1972,"Football",M,23.42,17
+1972,"Gymnastics",F,18.44,11
+1972,"Gymnastics",M,22.16,13
+1972,"Handball",M,25.24,14
+1972,"Hockey",M,23.58,18
+1972,"Ice Hockey",M,24.9,20
+1972,"Judo",M,26.65,4
+1972,"Luge",F,24.8,1
+1972,"Luge",M,24.35,5
+1972,"Modern Pentathlon",M,23.25,4
+1972,"Nordic Combined",M,23.59,1
+1972,"Rowing",M,24.32,26
+1972,"Sailing",M,25.26,13
+1972,"Ski Jumping",M,22.44,2
+1972,"Speed Skating",F,21.77,4
+1972,"Speed Skating",M,24.52,4
+1972,"Swimming",F,20.59,27
+1972,"Swimming",M,22.36,33
+1972,"Volleyball",F,23.21,12
+1972,"Volleyball",M,23.22,12
+1972,"Water Polo",M,25.68,11
+1972,"Weightlifting",M,28.81,9
+1972,"Wrestling",M,24.46,20
+1976,"Alpine Skiing",F,21.08,3
+1976,"Alpine Skiing",M,23.31,3
+1976,"Athletics",F,21.46,20
+1976,"Athletics",M,23.19,29
+1976,"Basketball",F,24.03,12
+1976,"Basketball",M,23.76,12
+1976,"Biathlon",M,22.05,2
+1976,"Boxing",M,20.51,11
+1976,"Canoeing",F,24.24,3
+1976,"Canoeing",M,24.93,16
+1976,"Cross Country Skiing",F,21.33,5
+1976,"Cross Country Skiing",M,22.92,7
+1976,"Cycling",M,23.62,12
+1976,"Diving",F,19.31,2
+1976,"Diving",M,22.26,2
+1976,"Fencing",F,22.64,6
+1976,"Fencing",M,23.06,18
+1976,"Figure Skating",F,19.62,2
+1976,"Figure Skating",M,22.81,2
+1976,"Football",M,23.48,17
+1976,"Gymnastics",F,18.36,11
+1976,"Gymnastics",M,22.07,13
+1976,"Handball",F,22.97,14
+1976,"Handball",M,25.06,14
+1976,"Hockey",M,23.11,14
+1976,"Ice Hockey",M,24.88,18
+1976,"Judo",M,27.43,6
+1976,"Luge",F,24.38,1
+1976,"Luge",M,25.06,3
+1976,"Modern Pentathlon",M,23,4
+1976,"Nordic Combined",M,23.59,1
+1976,"Rowing",F,23.46,24
+1976,"Rowing",M,24.59,31
+1976,"Sailing",M,23.12,12
+1976,"Ski Jumping",M,22.53,1
+1976,"Speed Skating",F,22.34,3
+1976,"Speed Skating",M,23.39,5
+1976,"Swimming",F,20.84,23
+1976,"Swimming",M,22.97,25
+1976,"Volleyball",F,22.42,12
+1976,"Volleyball",M,23.84,12
+1976,"Water Polo",M,25.07,11
+1976,"Weightlifting",M,29.9,9
+1976,"Wrestling",M,24.75,20
+1980,"Alpine Skiing",F,20.77,3
+1980,"Alpine Skiing",M,23.62,3
+1980,"Athletics",F,21.44,22
+1980,"Athletics",M,23.25,31
+1980,"Basketball",F,23.98,12
+1980,"Basketball",M,23.13,11
+1980,"Biathlon",M,22.95,3
+1980,"Boxing",M,21.24,11
+1980,"Canoeing",F,22.4,3
+1980,"Canoeing",M,24.32,16
+1980,"Cross Country Skiing",F,19.88,5
+1980,"Cross Country Skiing",M,21.75,7
+1980,"Cycling",M,23.49,13
+1980,"Diving",F,20.18,2
+1980,"Diving",M,22.13,2
+1980,"Fencing",F,18.85,6
+1980,"Fencing",M,23.33,17
+1980,"Figure Skating",F,19.27,3
+1980,"Figure Skating",M,22.23,3
+1980,"Football",M,23.27,16
+1980,"Gymnastics",F,18.58,12
+1980,"Gymnastics",M,21.78,13
+1980,"Handball",F,23.26,13
+1980,"Handball",M,25.12,14
+1980,"Hockey",F,22.87,15
+1980,"Hockey",M,23.18,16
+1980,"Ice Hockey",M,25.18,19
+1980,"Judo",M,26.03,8
+1980,"Luge",F,27.99,1
+1980,"Luge",M,25.71,3
+1980,"Modern Pentathlon",M,22.52,4
+1980,"Nordic Combined",M,23.59,1
+1980,"Rowing",F,22.71,25
+1980,"Rowing",M,23.85,30
+1980,"Sailing",M,24.22,12
+1980,"Ski Jumping",M,21.05,2
+1980,"Speed Skating",F,22.34,3
+1980,"Speed Skating",M,24.54,5
+1980,"Swimming",F,21.17,21
+1980,"Swimming",M,22.47,23
+1980,"Volleyball",F,23.91,10
+1980,"Volleyball",M,24.42,12
+1980,"Water Polo",M,25.79,11
+1980,"Weightlifting",M,27.13,9
+1980,"Wrestling",M,24.96,20
+1984,"Alpine Skiing",F,21.65,3
+1984,"Alpine Skiing",M,24.14,3
+1984,"Athletics",F,20.92,25
+1984,"Athletics",M,22.89,32
+1984,"Basketball",F,20.5,12
+1984,"Basketball",M,24.42,12
+1984,"Biathlon",M,22.9,6
+1984,"Boxing",M,21.37,12
+1984,"Canoeing",F,21.8,7
+1984,"Canoeing",M,25.74,16
+1984,"Cross Country Skiing",F,20.64,7
+1984,"Cross Country Skiing",M,21.98,7
+1984,"Cycling",F,18.62,1
+1984,"Cycling",M,22.92,13
+1984,"Diving",F,21.03,2
+1984,"Diving",M,23.84,2
+1984,"Fencing",F,20.13,6
+1984,"Fencing",M,23.51,18
+1984,"Figure Skating",F,19.5,3
+1984,"Figure Skating",M,22.32,3
+1984,"Football",M,22.79,16
+1984,"Gymnastics",F,18.65,13
+1984,"Gymnastics",M,22.14,15
+1984,"Handball",F,22.36,15
+1984,"Handball",M,24.35,14
+1984,"Hockey",F,22.24,16
+1984,"Hockey",M,22.35,16
+1984,"Ice Hockey",M,25.95,20
+1984,"Judo",M,29.44,8
+1984,"Luge",F,22.84,1
+1984,"Luge",M,26.48,3
+1984,"Modern Pentathlon",M,21.83,4
+1984,"Nordic Combined",M,21.55,1
+1984,"Rhythmic Gymnastics",F,16.18,1
+1984,"Rowing",F,23.01,24
+1984,"Rowing",M,24.41,29
+1984,"Sailing",M,24.54,13
+1984,"Ski Jumping",M,17.97,2
+1984,"Speed Skating",F,22.01,4
+1984,"Speed Skating",M,23.7,5
+1984,"Swimming",F,20.85,27
+1984,"Swimming",M,22.87,32
+1984,"Synchronized Swimming",F,20.32,3
+1984,"Volleyball",F,21.77,10
+1984,"Volleyball",M,23.4,12
+1984,"Water Polo",M,24.77,13
+1984,"Weightlifting",M,29.14,10
+1984,"Wrestling",M,25.31,20
+1988,"Alpine Skiing",F,22.27,5
+1988,"Alpine Skiing",M,24.88,5
+1988,"Athletics",F,20.87,26
+1988,"Athletics",M,23.25,32
+1988,"Basketball",F,20.13,12
+1988,"Basketball",M,25.05,12
+1988,"Biathlon",M,23.04,6
+1988,"Boxing",M,21.85,12
+1988,"Canoeing",F,23,7
+1988,"Canoeing",M,25.07,16
+1988,"Cross Country Skiing",F,20.95,7
+1988,"Cross Country Skiing",M,22.57,7
+1988,"Cycling",F,23.09,2
+1988,"Cycling",M,23.58,14
+1988,"Diving",F,18.48,2
+1988,"Diving",M,23.84,2
+1988,"Fencing",F,20.44,6
+1988,"Fencing",M,23.66,18
+1988,"Figure Skating",F,18.92,2
+1988,"Figure Skating",M,21.22,3
+1988,"Football",M,23.04,18
+1988,"Gymnastics",F,18.01,11
+1988,"Gymnastics",M,22.69,17
+1988,"Handball",F,21.41,12
+1988,"Handball",M,25.32,14
+1988,"Hockey",F,22.24,16
+1988,"Hockey",M,23.37,16
+1988,"Ice Hockey",M,25.82,21
+1988,"Judo",M,27.59,7
+1988,"Luge",F,22.84,1
+1988,"Luge",M,24.88,3
+1988,"Modern Pentathlon",M,21.46,4
+1988,"Nordic Combined",M,21.98,4
+1988,"Rhythmic Gymnastics",F,15.62,1
+1988,"Rowing",F,22.72,23
+1988,"Rowing",M,24.14,30
+1988,"Sailing",F,22.23,2
+1988,"Sailing",M,24.95,13
+1988,"Ski Jumping",M,18.81,6
+1988,"Speed Skating",F,23.17,5
+1988,"Speed Skating",M,23.31,5
+1988,"Swimming",F,20.86,25
+1988,"Swimming",M,22.94,32
+1988,"Synchronized Swimming",F,19.42,3
+1988,"Table Tennis",F,20.35,3
+1988,"Table Tennis",M,20.94,3
+1988,"Tennis",F,20.76,3
+1988,"Tennis",M,22.28,3
+1988,"Volleyball",F,21.99,12
+1988,"Volleyball",M,23.7,12
+1988,"Water Polo",M,24.71,13
+1988,"Weightlifting",M,29.38,10
+1988,"Wrestling",M,25.37,20
+1992,"Alpine Skiing",F,22.69,5
+1992,"Alpine Skiing",M,26.77,5
+1992,"Athletics",F,20.41,28
+1992,"Athletics",M,23.44,33
+1992,"Badminton",M,21.47,2
+1992,"Baseball",M,25.55,20
+1992,"Basketball",F,21.88,9
+1992,"Basketball",M,24.71,12
+1992,"Biathlon",F,20.06,5
+1992,"Biathlon",M,22.77,6
+1992,"Boxing",M,22.78,11
+1992,"Canoeing",F,21.98,8
+1992,"Canoeing",M,24.01,20
+1992,"Cross Country Skiing",F,20.14,8
+1992,"Cross Country Skiing",M,22.76,5
+1992,"Cycling",F,21.22,3
+1992,"Cycling",M,23.24,14
+1992,"Diving",F,18.9,2
+1992,"Diving",M,21.49,2
+1992,"Fencing",F,20.66,6
+1992,"Fencing",M,23.09,17
+1992,"Figure Skating",F,18.41,3
+1992,"Figure Skating",M,23,3
+1992,"Football",M,22.06,3
+1992,"Freestyle Skiing",F,20.96,1
+1992,"Freestyle Skiing",M,26.12,1
+1992,"Gymnastics",F,18.28,5
+1992,"Gymnastics",M,23.12,14
+1992,"Handball",F,22.64,3
+1992,"Handball",M,26.1,7
+1992,"Hockey",F,21.71,9
+1992,"Hockey",M,23.4,15
+1992,"Ice Hockey",M,26.02,22
+1992,"Judo",F,23.49,5
+1992,"Judo",M,26.71,4
+1992,"Luge",F,20.15,1
+1992,"Luge",M,25.74,3
+1992,"Modern Pentathlon",M,23.4,4
+1992,"Nordic Combined",M,20.36,4
+1992,"Rhythmic Gymnastics",F,15.24,1
+1992,"Rowing",F,22.86,22
+1992,"Rowing",M,24.54,28
+1992,"Sailing",F,20.93,4
+1992,"Sailing",M,25.06,12
+1992,"Short Track Speed Skating",F,22.23,5
+1992,"Short Track Speed Skating",M,21.61,3
+1992,"Ski Jumping",M,18.65,6
+1992,"Speed Skating",F,22.31,5
+1992,"Speed Skating",M,23.52,5
+1992,"Swimming",F,20.33,26
+1992,"Swimming",M,22.93,29
+1992,"Synchronized Swimming",F,20.17,4
+1992,"Table Tennis",F,23.58,3
+1992,"Table Tennis",M,23.19,3
+1992,"Tennis",F,21.19,3
+1992,"Tennis",M,22.16,3
+1992,"Volleyball",F,22.24,7
+1992,"Volleyball",M,23.27,12
+1992,"Water Polo",M,23.32,10
+1992,"Weightlifting",M,29.02,8
+1992,"Wrestling",M,25.83,20
+1994,"Alpine Skiing",F,23.46,5
+1994,"Alpine Skiing",M,25.12,5
+1994,"Biathlon",F,21.32,4
+1994,"Biathlon",M,22.92,6
+1994,"Cross Country Skiing",F,20.44,8
+1994,"Cross Country Skiing",M,23.02,6
+1994,"Figure Skating",F,17.8,2
+1994,"Figure Skating",M,22.02,3
+1994,"Freestyle Skiing",F,21.97,2
+1994,"Freestyle Skiing",M,23.74,2
+1994,"Ice Hockey",M,25.38,22
+1994,"Luge",F,22.86,1
+1994,"Luge",M,25.84,3
+1994,"Nordic Combined",M,20.72,4
+1994,"Short Track Speed Skating",F,20.14,5
+1994,"Short Track Speed Skating",M,23.44,5
+1994,"Ski Jumping",M,19.23,6
+1994,"Speed Skating",F,22.33,5
+1994,"Speed Skating",M,23.08,5
+1996,"Athletics",F,20.36,28
+1996,"Athletics",M,23.17,32
+1996,"Badminton",F,21.31,2
+1996,"Badminton",M,21.92,4
+1996,"Baseball",M,25.86,20
+1996,"Basketball",F,21.04,12
+1996,"Basketball",M,25.09,12
+1996,"Beach Volleyball",F,21.13,2
+1996,"Beach Volleyball",M,23.82,1
+1996,"Boxing",M,21.66,12
+1996,"Canoeing",F,22.66,8
+1996,"Canoeing",M,24.21,20
+1996,"Cycling",F,21.37,6
+1996,"Cycling",M,22.83,11
+1996,"Diving",F,18.75,2
+1996,"Diving",M,20.97,2
+1996,"Fencing",F,19.85,8
+1996,"Fencing",M,24.07,12
+1996,"Football",F,21.12,15
+1996,"Football",M,23.32,15
+1996,"Gymnastics",F,18.47,10
+1996,"Gymnastics",M,22.65,13
+1996,"Handball",F,22.4,6
+1996,"Handball",M,25.77,11
+1996,"Hockey",F,21.58,16
+1996,"Hockey",M,24.55,15
+1996,"Judo",F,24.96,7
+1996,"Judo",M,25.18,6
+1996,"Modern Pentathlon",M,23.15,1
+1996,"Rhythmic Gymnastics",F,15.47,7
+1996,"Rowing",F,22.84,19
+1996,"Rowing",M,24.86,24
+1996,"Sailing",F,20.75,4
+1996,"Sailing",M,24.77,12
+1996,"Softball",F,24.13,8
+1996,"Swimming",F,21.59,33
+1996,"Swimming",M,22.79,30
+1996,"Synchronized Swimming",F,19.5,10
+1996,"Table Tennis",F,23.58,3
+1996,"Table Tennis",M,21.36,3
+1996,"Tennis",F,21.61,3
+1996,"Tennis",M,24.08,3
+1996,"Volleyball",F,22.09,10
+1996,"Volleyball",M,22.7,10
+1996,"Water Polo",M,23.45,12
+1996,"Weightlifting",M,29.71,9
+1996,"Wrestling",M,24.59,20
+1998,"Alpine Skiing",F,23.16,5
+1998,"Alpine Skiing",M,26.57,5
+1998,"Biathlon",F,21.19,6
+1998,"Biathlon",M,22.8,6
+1998,"Cross Country Skiing",F,20.11,8
+1998,"Cross Country Skiing",M,22.73,5
+1998,"Figure Skating",F,18.16,3
+1998,"Figure Skating",M,23.03,3
+1998,"Freestyle Skiing",F,19.67,2
+1998,"Freestyle Skiing",M,24.15,2
+1998,"Ice Hockey",F,23.22,20
+1998,"Ice Hockey",M,26.2,21
+1998,"Luge",F,21.07,1
+1998,"Luge",M,25.74,3
+1998,"Nordic Combined",M,20.64,5
+1998,"Short Track Speed Skating",F,20.47,5
+1998,"Short Track Speed Skating",M,23.13,6
+1998,"Ski Jumping",M,19.64,6
+1998,"Snowboarding",F,22.88,2
+1998,"Snowboarding",M,24.01,2
+1998,"Speed Skating",F,22.09,5
+1998,"Speed Skating",M,25.34,5
+2000,"Athletics",F,21.7,29
+2000,"Athletics",M,23.69,34
+2000,"Badminton",F,20.89,4
+2000,"Badminton",M,23.75,4
+2000,"Baseball",M,25.31,24
+2000,"Basketball",F,22.44,11
+2000,"Basketball",M,25.52,12
+2000,"Beach Volleyball",F,21.78,2
+2000,"Beach Volleyball",M,25.49,2
+2000,"Boxing",M,21.71,12
+2000,"Canoeing",F,22.46,8
+2000,"Canoeing",M,24.57,20
+2000,"Cycling",F,23.4,7
+2000,"Cycling",M,23.18,18
+2000,"Diving",F,18.69,6
+2000,"Diving",M,21.36,6
+2000,"Fencing",F,20.34,9
+2000,"Fencing",M,22.72,14
+2000,"Football",F,22.26,17
+2000,"Football",M,24.02,14
+2000,"Gymnastics",F,17.68,11
+2000,"Gymnastics",M,22.4,13
+2000,"Handball",F,22.33,15
+2000,"Handball",M,25.19,15
+2000,"Hockey",F,22.01,16
+2000,"Hockey",M,24.21,16
+2000,"Judo",F,24.27,7
+2000,"Judo",M,27.2,7
+2000,"Modern Pentathlon",F,19.27,1
+2000,"Modern Pentathlon",M,22.35,1
+2000,"Rhythmic Gymnastics",F,16.72,7
+2000,"Rowing",F,22.74,20
+2000,"Rowing",M,24.57,28
+2000,"Sailing",F,21.33,4
+2000,"Sailing",M,24.27,14
+2000,"Softball",F,25.56,15
+2000,"Swimming",F,20.99,33
+2000,"Swimming",M,24.01,33
+2000,"Synchronized Swimming",F,19.45,10
+2000,"Table Tennis",F,21.08,3
+2000,"Table Tennis",M,21.96,3
+2000,"Taekwondo",F,20.67,4
+2000,"Taekwondo",M,21.07,4
+2000,"Tennis",F,22.23,3
+2000,"Tennis",M,23.4,3
+2000,"Trampolining",F,19.1,1
+2000,"Trampolining",M,25.39,1
+2000,"Triathlon",F,19.03,1
+2000,"Triathlon",M,22.34,1
+2000,"Volleyball",F,22.45,8
+2000,"Volleyball",M,22.97,11
+2000,"Water Polo",F,22.41,13
+2000,"Water Polo",M,25.57,13
+2000,"Weightlifting",F,26.08,7
+2000,"Weightlifting",M,28.98,8
+2000,"Wrestling",M,25.49,16
+2002,"Alpine Skiing",F,24.57,5
+2002,"Alpine Skiing",M,26.88,5
+2002,"Biathlon",F,20.28,7
+2002,"Biathlon",M,21.27,7
+2002,"Cross Country Skiing",F,20.43,9
+2002,"Cross Country Skiing",M,22.58,10
+2002,"Figure Skating",F,19.44,3
+2002,"Figure Skating",M,22.87,4
+2002,"Freestyle Skiing",F,21.46,2
+2002,"Freestyle Skiing",M,24.02,2
+2002,"Ice Hockey",F,24.19,20
+2002,"Ice Hockey",M,26.87,22
+2002,"Luge",F,22.15,1
+2002,"Luge",M,24.66,3
+2002,"Nordic Combined",M,21.15,6
+2002,"Short Track Speed Skating",F,21.03,7
+2002,"Short Track Speed Skating",M,23.82,8
+2002,"Skeleton",F,21.1,1
+2002,"Skeleton",M,25.31,1
+2002,"Ski Jumping",M,19.02,6
+2002,"Snowboarding",F,24.31,2
+2002,"Snowboarding",M,26.97,2
+2002,"Speed Skating",F,22.92,5
+2002,"Speed Skating",M,23.72,5
+2004,"Athletics",F,21.17,30
+2004,"Athletics",M,23,32
+2004,"Badminton",F,21.62,4
+2004,"Badminton",M,23.11,4
+2004,"Baseball",M,25.71,24
+2004,"Basketball",F,22.19,12
+2004,"Basketball",M,25.53,12
+2004,"Beach Volleyball",F,21.76,2
+2004,"Beach Volleyball",M,23.83,2
+2004,"Boxing",M,22.49,11
+2004,"Canoeing",F,21.98,8
+2004,"Canoeing",M,24.93,20
+2004,"Cycling",F,23.3,7
+2004,"Cycling",M,23.6,19
+2004,"Diving",F,19.06,6
+2004,"Diving",M,21.93,6
+2004,"Fencing",F,21.01,7
+2004,"Fencing",M,22.84,13
+2004,"Football",F,21.82,17
+2004,"Football",M,23.71,16
+2004,"Gymnastics",F,18.27,11
+2004,"Gymnastics",M,22.01,13
+2004,"Handball",F,22.21,15
+2004,"Handball",M,25.22,15
+2004,"Hockey",F,21.88,16
+2004,"Hockey",M,23.84,16
+2004,"Judo",F,27.16,7
+2004,"Judo",M,26.87,7
+2004,"Modern Pentathlon",F,20.28,1
+2004,"Modern Pentathlon",M,21.83,1
+2004,"Rhythmic Gymnastics",F,17.37,7
+2004,"Rowing",F,22.72,20
+2004,"Rowing",M,24.46,28
+2004,"Sailing",F,21.75,7
+2004,"Sailing",M,23.95,11
+2004,"Softball",F,25.36,15
+2004,"Swimming",F,21,32
+2004,"Swimming",M,24.51,31
+2004,"Synchronized Swimming",F,19.94,11
+2004,"Table Tennis",F,20.01,3
+2004,"Table Tennis",M,22.91,3
+2004,"Taekwondo",F,19.5,4
+2004,"Taekwondo",M,22.62,4
+2004,"Tennis",F,21.54,3
+2004,"Tennis",M,24.35,3
+2004,"Trampolining",F,20.83,1
+2004,"Trampolining",M,20.96,1
+2004,"Triathlon",F,19.95,1
+2004,"Triathlon",M,22.4,1
+2004,"Volleyball",F,21.51,12
+2004,"Volleyball",M,23.49,12
+2004,"Water Polo",F,22.42,13
+2004,"Water Polo",M,25.95,13
+2004,"Weightlifting",F,26.68,7
+2004,"Weightlifting",M,30.06,8
+2004,"Wrestling",F,22.53,4
+2004,"Wrestling",M,25.69,14
+2006,"Alpine Skiing",F,24.84,5
+2006,"Alpine Skiing",M,26.25,5
+2006,"Biathlon",F,21.36,8
+2006,"Biathlon",M,23.05,8
+2006,"Cross Country Skiing",F,21.49,10
+2006,"Cross Country Skiing",M,23.18,10
+2006,"Figure Skating",F,17.92,3
+2006,"Figure Skating",M,23.06,3
+2006,"Freestyle Skiing",F,21.88,2
+2006,"Freestyle Skiing",M,24.67,2
+2006,"Ice Hockey",F,24.16,20
+2006,"Ice Hockey",M,26.35,24
+2006,"Luge",F,22.15,1
+2006,"Luge",M,25.3,3
+2006,"Nordic Combined",M,20.67,6
+2006,"Short Track Speed Skating",F,21.06,8
+2006,"Short Track Speed Skating",M,22.02,8
+2006,"Skeleton",F,20.32,1
+2006,"Skeleton",M,29.22,1
+2006,"Ski Jumping",M,19.48,6
+2006,"Snowboarding",F,21.53,3
+2006,"Snowboarding",M,25.94,3
+2006,"Speed Skating",F,22.25,10
+2006,"Speed Skating",M,23.33,9
+2008,"Athletics",F,21.02,30
+2008,"Athletics",M,23.5,33
+2008,"Badminton",F,22.63,4
+2008,"Badminton",M,23.11,4
+2008,"Baseball",M,26.58,23
+2008,"Basketball",F,22.64,12
+2008,"Basketball",M,25.62,12
+2008,"Beach Volleyball",F,21.76,2
+2008,"Beach Volleyball",M,23.55,2
+2008,"Boxing",M,22.27,11
+2008,"Canoeing",F,21.79,8
+2008,"Canoeing",M,25.14,20
+2008,"Cycling",F,21.15,7
+2008,"Cycling",M,23.76,17
+2008,"Diving",F,17.86,6
+2008,"Diving",M,22.12,6
+2008,"Fencing",F,21.12,11
+2008,"Fencing",M,21.67,9
+2008,"Football",F,22.27,17
+2008,"Football",M,23.17,18
+2008,"Gymnastics",F,17.5,11
+2008,"Gymnastics",M,21.69,13
+2008,"Handball",F,22.46,8
+2008,"Handball",M,25.92,15
+2008,"Hockey",F,20.99,16
+2008,"Hockey",M,24.43,17
+2008,"Judo",F,25.43,7
+2008,"Judo",M,27.53,7
+2008,"Modern Pentathlon",F,18.73,1
+2008,"Modern Pentathlon",M,21.83,1
+2008,"Rhythmic Gymnastics",F,17.92,7
+2008,"Rowing",F,22.65,20
+2008,"Rowing",M,24.04,28
+2008,"Sailing",F,21.32,7
+2008,"Sailing",M,23.7,11
+2008,"Softball",F,23.23,15
+2008,"Swimming",F,20.89,35
+2008,"Swimming",M,24.27,36
+2008,"Synchronized Swimming",F,19.56,11
+2008,"Table Tennis",F,19.96,4
+2008,"Table Tennis",M,24.08,4
+2008,"Taekwondo",F,20.94,4
+2008,"Taekwondo",M,22.71,4
+2008,"Tennis",F,21.51,3
+2008,"Tennis",M,23.44,3
+2008,"Trampolining",F,19.53,1
+2008,"Trampolining",M,20.07,1
+2008,"Triathlon",F,18.52,1
+2008,"Triathlon",M,19.93,1
+2008,"Volleyball",F,20.74,12
+2008,"Volleyball",M,24.05,12
+2008,"Water Polo",F,22.57,12
+2008,"Water Polo",M,26.34,13
+2008,"Weightlifting",F,26.7,7
+2008,"Weightlifting",M,29.76,8
+2008,"Wrestling",F,21.92,4
+2008,"Wrestling",M,25.93,14
+2010,"Alpine Skiing",F,23.1,5
+2010,"Alpine Skiing",M,26.35,5
+2010,"Biathlon",F,21.07,8
+2010,"Biathlon",M,22.03,8
+2010,"Cross Country Skiing",F,21.37,9
+2010,"Cross Country Skiing",M,23.07,10
+2010,"Figure Skating",F,18.1,3
+2010,"Figure Skating",M,23.72,3
+2010,"Freestyle Skiing",F,22.4,3
+2010,"Freestyle Skiing",M,25.13,3
+2010,"Ice Hockey",F,23.85,21
+2010,"Ice Hockey",M,26.71,22
+2010,"Luge",F,23.99,1
+2010,"Luge",M,24.66,3
+2010,"Nordic Combined",M,20.57,6
+2010,"Short Track Speed Skating",F,22.05,7
+2010,"Short Track Speed Skating",M,22.6,8
+2010,"Skeleton",F,20.05,1
+2010,"Skeleton",M,24.49,1
+2010,"Ski Jumping",M,19.22,6
+2010,"Snowboarding",F,21.87,3
+2010,"Snowboarding",M,24.9,3
+2010,"Speed Skating",F,22.24,9
+2010,"Speed Skating",M,24.24,8
+2012,"Athletics",F,21.17,33
+2012,"Athletics",M,23.13,31
+2012,"Badminton",F,20.91,4
+2012,"Badminton",M,22.33,4
+2012,"Basketball",F,22.39,12
+2012,"Basketball",M,25.15,12
+2012,"Beach Volleyball",F,21.76,2
+2012,"Beach Volleyball",M,24.42,2
+2012,"Boxing",F,21.83,3
+2012,"Boxing",M,21.19,7
+2012,"Canoeing",F,22.09,9
+2012,"Canoeing",M,24.97,18
+2012,"Cycling",F,21.56,12
+2012,"Cycling",M,23.89,14
+2012,"Diving",F,19.12,6
+2012,"Diving",M,21.45,6
+2012,"Fencing",F,21.38,11
+2012,"Fencing",M,22.9,11
+2012,"Football",F,22.41,17
+2012,"Football",M,22.47,15
+2012,"Gymnastics",F,19.41,10
+2012,"Gymnastics",M,22.19,12
+2012,"Handball",F,22.11,8
+2012,"Handball",M,26.14,15
+2012,"Hockey",F,21.08,16
+2012,"Hockey",M,24.19,16
+2012,"Judo",F,23.18,7
+2012,"Judo",M,26.6,7
+2012,"Modern Pentathlon",F,19.14,1
+2012,"Modern Pentathlon",M,22.69,1
+2012,"Rhythmic Gymnastics",F,16.79,7
+2012,"Rowing",F,22.23,20
+2012,"Rowing",M,24.14,28
+2012,"Sailing",F,22.16,7
+2012,"Sailing",M,23.49,9
+2012,"Swimming",F,21.62,35
+2012,"Swimming",M,23.97,35
+2012,"Synchronized Swimming",F,19.75,11
+2012,"Table Tennis",F,21.08,4
+2012,"Table Tennis",M,23.29,4
+2012,"Taekwondo",F,21.45,4
+2012,"Taekwondo",M,21.94,4
+2012,"Tennis",F,21.39,4
+2012,"Tennis",M,23.74,4
+2012,"Trampolining",F,21.63,1
+2012,"Trampolining",M,20.2,1
+2012,"Triathlon",F,19.6,1
+2012,"Triathlon",M,20.68,1
+2012,"Volleyball",F,21.26,12
+2012,"Volleyball",M,24.21,12
+2012,"Water Polo",F,24.26,12
+2012,"Water Polo",M,26.23,13
+2012,"Weightlifting",F,27.09,7
+2012,"Weightlifting",M,29.59,8
+2012,"Wrestling",F,21.74,4
+2012,"Wrestling",M,26.46,14
+2014,"Alpine Skiing",F,22.98,6
+2014,"Alpine Skiing",M,25.49,5
+2014,"Biathlon",F,21.27,10
+2014,"Biathlon",M,21.96,10
+2014,"Cross Country Skiing",F,22.05,8
+2014,"Cross Country Skiing",M,22.75,10
+2014,"Figure Skating",F,18.27,4
+2014,"Figure Skating",M,22.54,5
+2014,"Freestyle Skiing",F,22.22,5
+2014,"Freestyle Skiing",M,24.91,5
+2014,"Ice Hockey",F,23.99,20
+2014,"Ice Hockey",M,26.64,24
+2014,"Luge",F,22.69,2
+2014,"Luge",M,25.07,6
+2014,"Nordic Combined",M,20.23,3
+2014,"Short Track Speed Skating",F,20.14,8
+2014,"Short Track Speed Skating",M,23.4,7
+2014,"Skeleton",F,26.37,1
+2014,"Skeleton",M,24.28,1
+2014,"Ski Jumping",F,21.2,1
+2014,"Ski Jumping",M,19.05,6
+2014,"Snowboarding",F,22.14,5
+2014,"Snowboarding",M,23.91,5
+2014,"Speed Skating",F,21.58,9
+2014,"Speed Skating",M,23.72,8
+2016,"Athletics",F,21.44,32
+2016,"Athletics",M,23.49,33
+2016,"Badminton",F,21.31,4
+2016,"Badminton",M,22.9,4
+2016,"Basketball",F,22.32,12
+2016,"Basketball",M,25.42,12
+2016,"Beach Volleyball",F,21.76,2
+2016,"Beach Volleyball",M,25.57,2
+2016,"Boxing",F,21.57,3
+2016,"Boxing",M,21.91,10
+2016,"Canoeing",F,22.25,9
+2016,"Canoeing",M,24.86,18
+2016,"Cycling",F,21.73,13
+2016,"Cycling",M,24.13,14
+2016,"Diving",F,19.38,6
+2016,"Diving",M,21.02,6
+2016,"Fencing",F,20.76,11
+2016,"Fencing",M,23.32,10
+2016,"Football",F,20.85,18
+2016,"Football",M,22.26,17
+2016,"Gymnastics",F,21.04,10
+2016,"Gymnastics",M,21.35,12
+2016,"Handball",F,22.03,15
+2016,"Handball",M,25.78,14
+2016,"Hockey",F,22.34,16
+2016,"Hockey",M,24.33,18
+2016,"Judo",F,24.14,7
+2016,"Judo",M,26.64,7
+2016,"Modern Pentathlon",F,19.49,1
+2016,"Modern Pentathlon",M,21.62,1
+2016,"Rhythmic Gymnastics",F,16.93,6
+2016,"Rowing",F,22.62,20
+2016,"Rowing",M,24.48,28
+2016,"Rugby Sevens",F,23.67,12
+2016,"Rugby Sevens",M,27.76,13
+2016,"Sailing",F,21.75,7
+2016,"Sailing",M,22.87,8
+2016,"Swimming",F,21.34,35
+2016,"Swimming",M,23.59,35
+2016,"Synchronized Swimming",F,19.05,11
+2016,"Table Tennis",F,21.42,4
+2016,"Table Tennis",M,22.45,4
+2016,"Taekwondo",F,21.02,4
+2016,"Taekwondo",M,21.41,4
+2016,"Tennis",F,21.26,4
+2016,"Tennis",M,23.14,4
+2016,"Trampolining",F,21.63,1
+2016,"Trampolining",M,22.05,1
+2016,"Triathlon",F,18.62,1
+2016,"Triathlon",M,20.68,1
+2016,"Volleyball",F,20.49,12
+2016,"Volleyball",M,22.61,12
+2016,"Water Polo",F,23.8,13
+2016,"Water Polo",M,25.3,13
+2016,"Weightlifting",F,26.52,7
+2016,"Weightlifting",M,29.19,8
+2016,"Wrestling",F,23.33,6
+2016,"Wrestling",M,26.37,12
