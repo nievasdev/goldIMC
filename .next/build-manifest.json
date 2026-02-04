@@ -1,0 +1,19 @@
+{
+  "pages": {
+    "/_app": []
+  },
+  "devFiles": [],
+  "polyfillFiles": [
+    "static/chunks/a6dad97d9634a72d.js"
+  ],
+  "lowPriorityFiles": [
+    "static/PIENEO1VTxlsGS1NDjx_0/_ssgManifest.js",
+    "static/PIENEO1VTxlsGS1NDjx_0/_buildManifest.js"
+  ],
+  "rootMainFiles": [
+    "static/chunks/05be8470af537e1f.js",
+    "static/chunks/f2f58a7e93290fbb.js",
+    "static/chunks/853ba5ed6222ccc2.js",
+    "static/chunks/turbopack-edb36ff4ae38f3a0.js"
+  ]
+}
